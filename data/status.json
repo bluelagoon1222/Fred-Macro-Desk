@@ -1,10 +1,10 @@
 {
- "updated": "2026-11-28T12:48:17.129042+09:00",
+ "updated": "2026-11-29T11:55:29.768181+09:00",
  "log": [
   {
    "source": "us_policy",
    "ok": true,
-   "msg": "FRED DFEDTAR+DFEDTARU | 1982-09-27~2026-11-27 n=16133"
+   "msg": "FRED DFEDTAR+DFEDTARU | 1982-09-27~2026-11-28 n=16134"
   },
   {
    "source": "us_eff",
@@ -94,17 +94,17 @@
   {
    "source": "eu_dfr",
    "ok": true,
-   "msg": "ECB FM.D.U2.EUR.4F.KR.DFR.LEV | 1999-01-01~2026-11-28 n=10194"
+   "msg": "ECB FM.D.U2.EUR.4F.KR.DFR.LEV | 1999-01-01~2026-11-29 n=10195"
   },
   {
    "source": "eu_mro",
    "ok": true,
-   "msg": "ECB FM.D.U2.EUR.4F.KR.MRR_FR.LEV | 1999-01-01~2026-11-28 n=7163"
+   "msg": "ECB FM.D.U2.EUR.4F.KR.MRR_FR.LEV | 1999-01-01~2026-11-29 n=7164"
   },
   {
    "source": "eu_mlf",
    "ok": true,
-   "msg": "ECB FM.D.U2.EUR.4F.KR.MLFR.LEV | 1999-01-01~2026-11-28 n=10194"
+   "msg": "ECB FM.D.U2.EUR.4F.KR.MLFR.LEV | 1999-01-01~2026-11-29 n=10195"
   },
   {
    "source": "eu_2y",
@@ -309,7 +309,7 @@
   {
    "source": "btc",
    "ok": true,
-   "msg": "Yahoo BTC-USD | 2014-09-17~2026-11-28 n=4455"
+   "msg": "Yahoo BTC-USD | 2014-09-17~2026-11-29 n=4456"
   }
  ]
 }
