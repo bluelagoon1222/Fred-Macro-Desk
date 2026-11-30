@@ -1,10 +1,10 @@
 {
- "updated": "2026-11-29T11:55:29.768181+09:00",
+ "updated": "2026-11-30T12:15:58.868658+09:00",
  "log": [
   {
    "source": "us_policy",
    "ok": true,
-   "msg": "FRED DFEDTAR+DFEDTARU | 1982-09-27~2026-11-28 n=16134"
+   "msg": "FRED DFEDTAR+DFEDTARU | 1982-09-27~2026-11-29 n=16135"
   },
   {
    "source": "us_eff",
@@ -34,7 +34,7 @@
   {
    "source": "kr_policy",
    "ok": true,
-   "msg": "ECOS 722Y001 0101000 (D) | 1999-05-06~2026-11-26 n=10066"
+   "msg": "ECOS 722Y001 0101000 (D) | 1999-05-06~2026-11-27 n=10067"
   },
   {
    "source": "kr_2y",
@@ -64,47 +64,47 @@
   {
    "source": "fx_usdkrw",
    "ok": true,
-   "msg": "ECOS 731Y001 0000001 (D) | 1964-05-04~2026-11-27 n=17557"
+   "msg": "ECOS 731Y001 0000001 (D) | 1964-05-04~2026-11-30 n=17558"
   },
   {
    "source": "jp_2y",
    "ok": true,
-   "msg": "MOF JGB 2Y | 1974-09-24~2026-11-26 n=12986"
+   "msg": "MOF JGB 2Y | 1974-09-24~2026-11-27 n=12987"
   },
   {
    "source": "jp_5y",
    "ok": true,
-   "msg": "MOF JGB 5Y | 1974-09-24~2026-11-26 n=13347"
+   "msg": "MOF JGB 5Y | 1974-09-24~2026-11-27 n=13348"
   },
   {
    "source": "jp_10y",
    "ok": true,
-   "msg": "MOF JGB 10Y | 1986-07-05~2026-11-26 n=9986"
+   "msg": "MOF JGB 10Y | 1986-07-05~2026-11-27 n=9987"
   },
   {
    "source": "jp_30y",
    "ok": true,
-   "msg": "MOF JGB 30Y | 1999-09-02~2026-11-26 n=6670"
+   "msg": "MOF JGB 30Y | 1999-09-02~2026-11-27 n=6671"
   },
   {
    "source": "jp_policy",
    "ok": true,
-   "msg": "BOJ API FM01 STRDCLUCON (daily) | 1998-01-05~2026-11-25 n=7081"
+   "msg": "BOJ API FM01 STRDCLUCON (daily) | 1998-01-05~2026-11-26 n=7082"
   },
   {
    "source": "eu_dfr",
    "ok": true,
-   "msg": "ECB FM.D.U2.EUR.4F.KR.DFR.LEV | 1999-01-01~2026-11-29 n=10195"
+   "msg": "ECB FM.D.U2.EUR.4F.KR.DFR.LEV | 1999-01-01~2026-11-30 n=10196"
   },
   {
    "source": "eu_mro",
    "ok": true,
-   "msg": "ECB FM.D.U2.EUR.4F.KR.MRR_FR.LEV | 1999-01-01~2026-11-29 n=7164"
+   "msg": "ECB FM.D.U2.EUR.4F.KR.MRR_FR.LEV | 1999-01-01~2026-11-30 n=7165"
   },
   {
    "source": "eu_mlf",
    "ok": true,
-   "msg": "ECB FM.D.U2.EUR.4F.KR.MLFR.LEV | 1999-01-01~2026-11-29 n=10195"
+   "msg": "ECB FM.D.U2.EUR.4F.KR.MLFR.LEV | 1999-01-01~2026-11-30 n=10196"
   },
   {
    "source": "eu_2y",
@@ -184,17 +184,17 @@
   {
    "source": "fx_dxy",
    "ok": true,
-   "msg": "Yahoo DX-Y.NYB | 1971-01-04~2026-11-27 n=14195"
+   "msg": "Yahoo DX-Y.NYB | 1971-01-04~2026-11-29 n=14196"
   },
   {
    "source": "silver",
    "ok": true,
-   "msg": "Yahoo SI=F | 2000-08-29~2026-11-27 n=6587"
+   "msg": "Yahoo SI=F | 2000-08-29~2026-11-29 n=6588"
   },
   {
    "source": "copper",
    "ok": true,
-   "msg": "Yahoo HG=F | 2000-08-29~2026-11-27 n=6590"
+   "msg": "Yahoo HG=F | 2000-08-29~2026-11-29 n=6591"
   },
   {
    "source": "vol_move",
@@ -219,17 +219,17 @@
   {
    "source": "eq_kospi",
    "ok": true,
-   "msg": "Yahoo ^KS11 | 1996-12-11~2026-11-27 n=7375"
+   "msg": "Yahoo ^KS11 | 1996-12-11~2026-11-30 n=7376"
   },
   {
    "source": "eq_kosdaq",
    "ok": true,
-   "msg": "Yahoo ^KQ11 | 2000-10-16~2026-11-27 n=6436"
+   "msg": "Yahoo ^KQ11 | 2000-10-16~2026-11-30 n=6437"
   },
   {
    "source": "eq_nikkei",
    "ok": true,
-   "msg": "Yahoo ^N225 | 1970-01-05~2026-11-27 n=13990"
+   "msg": "Yahoo ^N225 | 1970-01-05~2026-11-30 n=13991"
   },
   {
    "source": "eq_sx5e",
@@ -304,12 +304,12 @@
   {
    "source": "gold",
    "ok": true,
-   "msg": "Yahoo GC=F | 2000-08-29~2026-11-27 n=6586"
+   "msg": "Yahoo GC=F | 2000-08-29~2026-11-29 n=6587"
   },
   {
    "source": "btc",
    "ok": true,
-   "msg": "Yahoo BTC-USD | 2014-09-17~2026-11-29 n=4456"
+   "msg": "Yahoo BTC-USD | 2014-09-17~2026-11-30 n=4457"
   }
  ]
 }
