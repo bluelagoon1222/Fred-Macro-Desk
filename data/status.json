@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-04T19:58:35.770373+09:00",
+ "updated": "2026-12-05T03:16:34.601693+09:00",
  "log": [
   {
    "source": "us_policy",
    "ok": true,
-   "msg": "FRED DFEDTAR+DFEDTARU | 1982-09-27~2026-12-03 n=16139"
+   "msg": "FRED DFEDTAR+DFEDTARU | 1982-09-27~2026-12-04 n=16140"
   },
   {
    "source": "us_eff",
@@ -109,22 +109,22 @@
   {
    "source": "eu_2y",
    "ok": true,
-   "msg": "Bundesbank BBSIS R02XX | 1997-08-07~2026-12-03 n=7445"
+   "msg": "Bundesbank BBSIS R02XX | 1997-08-07~2026-12-04 n=7446"
   },
   {
    "source": "eu_5y",
    "ok": true,
-   "msg": "Bundesbank BBSIS R05XX | 1997-08-07~2026-12-03 n=7445"
+   "msg": "Bundesbank BBSIS R05XX | 1997-08-07~2026-12-04 n=7446"
   },
   {
    "source": "eu_10y",
    "ok": true,
-   "msg": "Bundesbank BBSIS R10XX | 1997-08-07~2026-12-03 n=7445"
+   "msg": "Bundesbank BBSIS R10XX | 1997-08-07~2026-12-04 n=7446"
   },
   {
    "source": "eu_30y",
    "ok": true,
-   "msg": "Bundesbank BBSIS R30XX | 2000-08-01~2026-12-03 n=6693"
+   "msg": "Bundesbank BBSIS R30XX | 2000-08-01~2026-12-04 n=6694"
   },
   {
    "source": "fx_usdjpy",
@@ -154,12 +154,12 @@
   {
    "source": "cr_us_hy",
    "ok": true,
-   "msg": "FRED BAMLH0A0HYM2 | 2023-12-04~2026-12-02 n=786"
+   "msg": "FRED BAMLH0A0HYM2 | 2023-12-05~2026-12-03 n=786"
   },
   {
    "source": "cr_us_ig",
    "ok": true,
-   "msg": "FRED BAMLC0A0CM | 2023-12-04~2026-12-02 n=785"
+   "msg": "FRED BAMLC0A0CM | 2023-12-05~2026-12-03 n=785"
   },
   {
    "source": "cr_us_baa",
@@ -179,7 +179,7 @@
   {
    "source": "vol_vix",
    "ok": true,
-   "msg": "FRED VIXCLS | 1990-01-02~2026-12-02 n=9330"
+   "msg": "FRED VIXCLS | 1990-01-02~2026-12-03 n=9331"
   },
   {
    "source": "fx_dxy",
@@ -199,37 +199,37 @@
   {
    "source": "vol_move",
    "ok": true,
-   "msg": "Yahoo ^MOVE | 2002-11-12~2026-12-03 n=5949"
+   "msg": "Yahoo ^MOVE | 2002-11-12~2026-12-04 n=5950"
   },
   {
    "source": "eq_spx",
    "ok": true,
-   "msg": "Yahoo ^GSPC | 1970-01-02~2026-12-03 n=14353"
+   "msg": "Yahoo ^GSPC | 1970-01-02~2026-12-04 n=14354"
   },
   {
    "source": "eq_ndx100",
    "ok": true,
-   "msg": "Yahoo ^NDX | 1985-10-01~2026-12-03 n=10374"
+   "msg": "Yahoo ^NDX | 1985-10-01~2026-12-04 n=10375"
   },
   {
    "source": "eq_ndx",
    "ok": true,
-   "msg": "Yahoo ^IXIC | 1971-02-05~2026-12-03 n=14075"
+   "msg": "Yahoo ^IXIC | 1971-02-05~2026-12-04 n=14076"
   },
   {
    "source": "eq_kospi",
    "ok": true,
-   "msg": "Yahoo ^KS11 | 1996-12-11~2026-12-04 n=7380"
+   "msg": "Yahoo ^KS11 | 1996-12-11~2026-12-03 n=7379"
   },
   {
    "source": "eq_kosdaq",
    "ok": true,
-   "msg": "Yahoo ^KQ11 | 2000-10-16~2026-12-04 n=6441"
+   "msg": "Yahoo ^KQ11 | 2000-10-16~2026-12-03 n=6440"
   },
   {
    "source": "eq_nikkei",
    "ok": true,
-   "msg": "Yahoo ^N225 | 1970-01-05~2026-12-04 n=13995"
+   "msg": "Yahoo ^N225 | 1970-01-05~2026-12-03 n=13994"
   },
   {
    "source": "eq_sx5e",
@@ -259,12 +259,12 @@
   {
    "source": "m_us_unemp",
    "ok": true,
-   "msg": "FRED UNRATE | 1948-01-01~2026-10-01 n=945"
+   "msg": "FRED UNRATE | 1948-01-01~2026-11-01 n=946"
   },
   {
    "source": "m_us_nfp",
    "ok": true,
-   "msg": "FRED PAYEMS MoM | 1939-02-01~2026-10-01 n=1053"
+   "msg": "FRED PAYEMS MoM | 1939-02-01~2026-11-01 n=1054"
   },
   {
    "source": "m_us_m2",
