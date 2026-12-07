@@ -1,65 +1,65 @@
 {
- "updated": "2026-12-07T12:11:57.860915+09:00",
+ "updated": "2026-12-08T08:10:22.027973+09:00",
  "log": [
   {
    "source": "us_policy",
    "ok": true,
-   "msg": "FRED DFEDTAR+DFEDTARU | 1982-09-27~2026-12-06 n=16142"
+   "msg": "FRED DFEDTAR+DFEDTARU | 1982-09-27~2026-12-07 n=16143"
   },
   {
    "source": "us_eff",
    "ok": true,
-   "msg": "FRED DFF | 1954-07-01~2026-12-03 n=26454"
+   "msg": "FRED DFF | 1954-07-01~2026-12-04 n=26455"
   },
   {
    "source": "us_2y",
    "ok": true,
-   "msg": "FRED DGS2 | 1976-06-01~2026-12-03 n=12623"
+   "msg": "FRED DGS2 | 1976-06-01~2026-12-04 n=12624"
   },
   {
    "source": "us_5y",
    "ok": true,
-   "msg": "FRED DGS5 | 1962-01-02~2026-12-03 n=16215"
+   "msg": "FRED DGS5 | 1962-01-02~2026-12-04 n=16216"
   },
   {
    "source": "us_10y",
    "ok": true,
-   "msg": "FRED DGS10 | 1962-01-02~2026-12-03 n=16215"
+   "msg": "FRED DGS10 | 1962-01-02~2026-12-04 n=16216"
   },
   {
    "source": "us_30y",
    "ok": true,
-   "msg": "FRED DGS30 | 1977-02-15~2026-12-03 n=12445"
+   "msg": "FRED DGS30 | 1977-02-15~2026-12-04 n=12446"
   },
   {
    "source": "kr_policy",
    "ok": true,
-   "msg": "ECOS 722Y001 0101000 (D) | 1999-05-06~2026-12-04 n=10074"
+   "msg": "ECOS 722Y001 0101000 (D) | 1999-05-06~2026-12-05 n=10075"
   },
   {
    "source": "kr_2y",
    "ok": true,
-   "msg": "ECOS 817Y002 010195000 (D) | 2021-03-10~2026-12-04 n=1413"
+   "msg": "ECOS 817Y002 010195000 (D) | 2021-03-10~2026-12-07 n=1414"
   },
   {
    "source": "kr_3y",
    "ok": true,
-   "msg": "ECOS 817Y002 010200000 (D) | 1998-11-13~2026-12-04 n=6953"
+   "msg": "ECOS 817Y002 010200000 (D) | 1998-11-13~2026-12-07 n=6954"
   },
   {
    "source": "kr_5y",
    "ok": true,
-   "msg": "ECOS 817Y002 010200001 (D) | 2000-01-04~2026-12-04 n=6664"
+   "msg": "ECOS 817Y002 010200001 (D) | 2000-01-04~2026-12-07 n=6665"
   },
   {
    "source": "kr_10y",
    "ok": true,
-   "msg": "ECOS 817Y002 010210000 (D) | 2000-12-18~2026-12-04 n=6429"
+   "msg": "ECOS 817Y002 010210000 (D) | 2000-12-18~2026-12-07 n=6430"
   },
   {
    "source": "kr_30y",
    "ok": true,
-   "msg": "ECOS 817Y002 010230000 (D) | 2012-09-11~2026-12-04 n=3508"
+   "msg": "ECOS 817Y002 010230000 (D) | 2012-09-11~2026-12-07 n=3509"
   },
   {
    "source": "fx_usdkrw",
@@ -109,22 +109,22 @@
   {
    "source": "eu_2y",
    "ok": true,
-   "msg": "Bundesbank BBSIS R02XX | 1997-08-07~2026-12-04 n=7446"
+   "msg": "Bundesbank BBSIS R02XX | 1997-08-07~2026-12-07 n=7447"
   },
   {
    "source": "eu_5y",
    "ok": true,
-   "msg": "Bundesbank BBSIS R05XX | 1997-08-07~2026-12-04 n=7446"
+   "msg": "Bundesbank BBSIS R05XX | 1997-08-07~2026-12-07 n=7447"
   },
   {
    "source": "eu_10y",
    "ok": true,
-   "msg": "Bundesbank BBSIS R10XX | 1997-08-07~2026-12-04 n=7446"
+   "msg": "Bundesbank BBSIS R10XX | 1997-08-07~2026-12-07 n=7447"
   },
   {
    "source": "eu_30y",
    "ok": true,
-   "msg": "Bundesbank BBSIS R30XX | 2000-08-01~2026-12-04 n=6694"
+   "msg": "Bundesbank BBSIS R30XX | 2000-08-01~2026-12-07 n=6695"
   },
   {
    "source": "fx_usdjpy",
@@ -154,12 +154,12 @@
   {
    "source": "cr_us_hy",
    "ok": true,
-   "msg": "FRED BAMLH0A0HYM2 | 2023-12-05~2026-12-03 n=786"
+   "msg": "FRED BAMLH0A0HYM2 | 2023-12-08~2026-12-04 n=784"
   },
   {
    "source": "cr_us_ig",
    "ok": true,
-   "msg": "FRED BAMLC0A0CM | 2023-12-05~2026-12-03 n=785"
+   "msg": "FRED BAMLC0A0CM | 2023-12-08~2026-12-04 n=783"
   },
   {
    "source": "cr_us_baa",
@@ -169,67 +169,67 @@
   {
    "source": "infl_bei10",
    "ok": true,
-   "msg": "FRED T10YIE | 2003-01-02~2026-12-04 n=5985"
+   "msg": "FRED T10YIE | 2003-01-02~2026-12-07 n=5986"
   },
   {
    "source": "infl_real10",
    "ok": true,
-   "msg": "FRED DFII10 | 2003-01-02~2026-12-03 n=5984"
+   "msg": "FRED DFII10 | 2003-01-02~2026-12-04 n=5985"
   },
   {
    "source": "vol_vix",
    "ok": true,
-   "msg": "FRED VIXCLS | 1990-01-02~2026-12-03 n=9331"
+   "msg": "FRED VIXCLS | 1990-01-02~2026-12-04 n=9332"
   },
   {
    "source": "fx_dxy",
    "ok": true,
-   "msg": "Yahoo DX-Y.NYB | 1971-01-04~2026-12-06 n=14201"
+   "msg": "Yahoo DX-Y.NYB | 1971-01-04~2026-12-07 n=14201"
   },
   {
    "source": "silver",
    "ok": true,
-   "msg": "Yahoo SI=F | 2000-08-29~2026-12-06 n=6593"
+   "msg": "Yahoo SI=F | 2000-08-29~2026-12-07 n=6593"
   },
   {
    "source": "copper",
    "ok": true,
-   "msg": "Yahoo HG=F | 2000-08-29~2026-12-06 n=6596"
+   "msg": "Yahoo HG=F | 2000-08-29~2026-12-07 n=6596"
   },
   {
    "source": "vol_move",
    "ok": true,
-   "msg": "Yahoo ^MOVE | 2002-11-12~2026-12-04 n=5950"
+   "msg": "Yahoo ^MOVE | 2002-11-12~2026-12-07 n=5951"
   },
   {
    "source": "eq_spx",
    "ok": true,
-   "msg": "Yahoo ^GSPC | 1970-01-02~2026-12-04 n=14354"
+   "msg": "Yahoo ^GSPC | 1970-01-02~2026-12-07 n=14355"
   },
   {
    "source": "eq_ndx100",
    "ok": true,
-   "msg": "Yahoo ^NDX | 1985-10-01~2026-12-04 n=10375"
+   "msg": "Yahoo ^NDX | 1985-10-01~2026-12-07 n=10376"
   },
   {
    "source": "eq_ndx",
    "ok": true,
-   "msg": "Yahoo ^IXIC | 1971-02-05~2026-12-04 n=14076"
+   "msg": "Yahoo ^IXIC | 1971-02-05~2026-12-07 n=14077"
   },
   {
    "source": "eq_kospi",
    "ok": true,
-   "msg": "Yahoo ^KS11 | 1996-12-11~2026-12-07 n=7381"
+   "msg": "Yahoo ^KS11 | 1996-12-11~2026-12-04 n=7380"
   },
   {
    "source": "eq_kosdaq",
    "ok": true,
-   "msg": "Yahoo ^KQ11 | 2000-10-16~2026-12-07 n=6442"
+   "msg": "Yahoo ^KQ11 | 2000-10-16~2026-12-04 n=6441"
   },
   {
    "source": "eq_nikkei",
    "ok": true,
-   "msg": "Yahoo ^N225 | 1970-01-05~2026-12-07 n=13996"
+   "msg": "Yahoo ^N225 | 1970-01-05~2026-12-04 n=13995"
   },
   {
    "source": "eq_sx5e",
@@ -239,7 +239,7 @@
   {
    "source": "vol_fg",
    "ok": true,
-   "msg": "CNN Fear & Greed | 2020-07-15~2026-12-04 n=1607"
+   "msg": "CNN Fear & Greed | 2020-07-15~2026-12-07 n=1608"
   },
   {
    "source": "m_us_cpi",
@@ -279,7 +279,7 @@
   {
    "source": "kr_corp_aa",
    "ok": true,
-   "msg": "ECOS 817Y002 010300000 (D) | 1995-01-03~2026-12-04 n=8103"
+   "msg": "ECOS 817Y002 010300000 (D) | 1995-01-03~2026-12-07 n=8104"
   },
   {
    "source": "m_kr_cpi",
@@ -304,12 +304,12 @@
   {
    "source": "gold",
    "ok": true,
-   "msg": "Yahoo GC=F | 2000-08-29~2026-12-06 n=6592"
+   "msg": "Yahoo GC=F | 2000-08-29~2026-12-07 n=6592"
   },
   {
    "source": "btc",
    "ok": true,
-   "msg": "Yahoo BTC-USD | 2014-09-17~2026-12-07 n=4464"
+   "msg": "Yahoo BTC-USD | 2014-09-17~2026-12-07 n=4465"
   }
  ]
 }
