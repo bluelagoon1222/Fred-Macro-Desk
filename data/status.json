@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T06:31:27.678757+09:00",
+ "updated": "2026-12-09T15:33:37.092739+09:00",
  "log": [
   {
    "source": "us_policy",
@@ -34,7 +34,7 @@
   {
    "source": "kr_policy",
    "ok": true,
-   "msg": "ECOS 722Y001 0101000 (D) | 1999-05-06~2026-12-06 n=10076"
+   "msg": "ECOS 722Y001 0101000 (D) | 1999-05-06~2026-12-07 n=10077"
   },
   {
    "source": "kr_2y",
@@ -64,47 +64,47 @@
   {
    "source": "fx_usdkrw",
    "ok": true,
-   "msg": "ECOS 731Y001 0000001 (D) | 1964-05-04~2026-12-08 n=17564"
+   "msg": "ECOS 731Y001 0000001 (D) | 1964-05-04~2026-12-09 n=17565"
   },
   {
    "source": "jp_2y",
    "ok": true,
-   "msg": "MOF JGB 2Y | 1974-09-24~2026-12-07 n=12993"
+   "msg": "MOF JGB 2Y | 1974-09-24~2026-12-08 n=12994"
   },
   {
    "source": "jp_5y",
    "ok": true,
-   "msg": "MOF JGB 5Y | 1974-09-24~2026-12-07 n=13354"
+   "msg": "MOF JGB 5Y | 1974-09-24~2026-12-08 n=13355"
   },
   {
    "source": "jp_10y",
    "ok": true,
-   "msg": "MOF JGB 10Y | 1986-07-05~2026-12-07 n=9993"
+   "msg": "MOF JGB 10Y | 1986-07-05~2026-12-08 n=9994"
   },
   {
    "source": "jp_30y",
    "ok": true,
-   "msg": "MOF JGB 30Y | 1999-09-02~2026-12-07 n=6677"
+   "msg": "MOF JGB 30Y | 1999-09-02~2026-12-08 n=6678"
   },
   {
    "source": "jp_policy",
    "ok": true,
-   "msg": "BOJ API FM01 STRDCLUCON (daily) | 1998-01-05~2026-12-04 n=7088"
+   "msg": "BOJ API FM01 STRDCLUCON (daily) | 1998-01-05~2026-12-07 n=7089"
   },
   {
    "source": "eu_dfr",
    "ok": true,
-   "msg": "ECB FM.D.U2.EUR.4F.KR.DFR.LEV | 1999-01-01~2026-12-08 n=10204"
+   "msg": "ECB FM.D.U2.EUR.4F.KR.DFR.LEV | 1999-01-01~2026-12-09 n=10205"
   },
   {
    "source": "eu_mro",
    "ok": true,
-   "msg": "ECB FM.D.U2.EUR.4F.KR.MRR_FR.LEV | 1999-01-01~2026-12-08 n=7173"
+   "msg": "ECB FM.D.U2.EUR.4F.KR.MRR_FR.LEV | 1999-01-01~2026-12-09 n=7174"
   },
   {
    "source": "eu_mlf",
    "ok": true,
-   "msg": "ECB FM.D.U2.EUR.4F.KR.MLFR.LEV | 1999-01-01~2026-12-08 n=10204"
+   "msg": "ECB FM.D.U2.EUR.4F.KR.MLFR.LEV | 1999-01-01~2026-12-09 n=10205"
   },
   {
    "source": "eu_2y",
@@ -164,12 +164,12 @@
   {
    "source": "cr_us_baa",
    "ok": true,
-   "msg": "FRED BAA10Y | 1986-01-02~2026-12-04 n=10231"
+   "msg": "FRED BAA10Y | 1986-01-02~2026-12-07 n=10232"
   },
   {
    "source": "infl_bei10",
    "ok": true,
-   "msg": "FRED T10YIE | 2003-01-02~2026-12-07 n=5986"
+   "msg": "FRED T10YIE | 2003-01-02~2026-12-08 n=5987"
   },
   {
    "source": "infl_real10",
@@ -184,17 +184,17 @@
   {
    "source": "fx_dxy",
    "ok": true,
-   "msg": "Yahoo DX-Y.NYB | 1971-01-04~2026-12-08 n=14202"
+   "msg": "Yahoo DX-Y.NYB | 1971-01-04~2026-12-09 n=14203"
   },
   {
    "source": "silver",
    "ok": true,
-   "msg": "Yahoo SI=F | 2000-08-29~2026-12-08 n=6594"
+   "msg": "Yahoo SI=F | 2000-08-29~2026-12-09 n=6595"
   },
   {
    "source": "copper",
    "ok": true,
-   "msg": "Yahoo HG=F | 2000-08-29~2026-12-08 n=6597"
+   "msg": "Yahoo HG=F | 2000-08-29~2026-12-09 n=6598"
   },
   {
    "source": "vol_move",
@@ -219,17 +219,17 @@
   {
    "source": "eq_kospi",
    "ok": true,
-   "msg": "Yahoo ^KS11 | 1996-12-11~2026-12-07 n=7381"
+   "msg": "Yahoo ^KS11 | 1996-12-11~2026-12-09 n=7383"
   },
   {
    "source": "eq_kosdaq",
    "ok": true,
-   "msg": "Yahoo ^KQ11 | 2000-10-16~2026-12-07 n=6442"
+   "msg": "Yahoo ^KQ11 | 2000-10-16~2026-12-09 n=6444"
   },
   {
    "source": "eq_nikkei",
    "ok": true,
-   "msg": "Yahoo ^N225 | 1970-01-05~2026-12-07 n=13996"
+   "msg": "Yahoo ^N225 | 1970-01-05~2026-12-09 n=13998"
   },
   {
    "source": "eq_sx5e",
@@ -239,7 +239,7 @@
   {
    "source": "vol_fg",
    "ok": true,
-   "msg": "CNN Fear & Greed | 2020-07-15~2026-12-08 n=1609"
+   "msg": "CNN Fear & Greed | 2020-07-15~2026-12-09 n=1610"
   },
   {
    "source": "m_us_cpi",
@@ -304,12 +304,12 @@
   {
    "source": "gold",
    "ok": true,
-   "msg": "Yahoo GC=F | 2000-08-29~2026-12-08 n=6593"
+   "msg": "Yahoo GC=F | 2000-08-29~2026-12-09 n=6594"
   },
   {
    "source": "btc",
    "ok": true,
-   "msg": "Yahoo BTC-USD | 2014-09-17~2026-12-08 n=4466"
+   "msg": "Yahoo BTC-USD | 2014-09-17~2026-12-09 n=4466"
   }
  ]
 }
