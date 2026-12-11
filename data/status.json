@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T19:16:15.491532+09:00",
+ "updated": "2026-12-11T11:49:44.632393+09:00",
  "log": [
   {
    "source": "us_policy",
@@ -9,27 +9,27 @@
   {
    "source": "us_eff",
    "ok": true,
-   "msg": "FRED DFF | 1954-07-01~2026-12-08 n=26459"
+   "msg": "FRED DFF | 1954-07-01~2026-12-09 n=26460"
   },
   {
    "source": "us_2y",
    "ok": true,
-   "msg": "FRED DGS2 | 1976-06-01~2026-12-08 n=12626"
+   "msg": "FRED DGS2 | 1976-06-01~2026-12-09 n=12627"
   },
   {
    "source": "us_5y",
    "ok": true,
-   "msg": "FRED DGS5 | 1962-01-02~2026-12-08 n=16218"
+   "msg": "FRED DGS5 | 1962-01-02~2026-12-09 n=16219"
   },
   {
    "source": "us_10y",
    "ok": true,
-   "msg": "FRED DGS10 | 1962-01-02~2026-12-08 n=16218"
+   "msg": "FRED DGS10 | 1962-01-02~2026-12-09 n=16219"
   },
   {
    "source": "us_30y",
    "ok": true,
-   "msg": "FRED DGS30 | 1977-02-15~2026-12-08 n=12448"
+   "msg": "FRED DGS30 | 1977-02-15~2026-12-09 n=12449"
   },
   {
    "source": "kr_policy",
@@ -64,67 +64,67 @@
   {
    "source": "fx_usdkrw",
    "ok": true,
-   "msg": "ECOS 731Y001 0000001 (D) | 1964-05-04~2026-12-10 n=17566"
+   "msg": "ECOS 731Y001 0000001 (D) | 1964-05-04~2026-12-11 n=17567"
   },
   {
    "source": "jp_2y",
    "ok": true,
-   "msg": "MOF JGB 2Y | 1974-09-24~2026-12-09 n=12995"
+   "msg": "MOF JGB 2Y | 1974-09-24~2026-12-10 n=12996"
   },
   {
    "source": "jp_5y",
    "ok": true,
-   "msg": "MOF JGB 5Y | 1974-09-24~2026-12-09 n=13356"
+   "msg": "MOF JGB 5Y | 1974-09-24~2026-12-10 n=13357"
   },
   {
    "source": "jp_10y",
    "ok": true,
-   "msg": "MOF JGB 10Y | 1986-07-05~2026-12-09 n=9995"
+   "msg": "MOF JGB 10Y | 1986-07-05~2026-12-10 n=9996"
   },
   {
    "source": "jp_30y",
    "ok": true,
-   "msg": "MOF JGB 30Y | 1999-09-02~2026-12-09 n=6679"
+   "msg": "MOF JGB 30Y | 1999-09-02~2026-12-10 n=6680"
   },
   {
    "source": "jp_policy",
    "ok": true,
-   "msg": "BOJ API FM01 STRDCLUCON (daily) | 1998-01-05~2026-12-08 n=7090"
+   "msg": "BOJ API FM01 STRDCLUCON (daily) | 1998-01-05~2026-12-09 n=7091"
   },
   {
    "source": "eu_dfr",
    "ok": true,
-   "msg": "ECB FM.D.U2.EUR.4F.KR.DFR.LEV | 1999-01-01~2026-12-10 n=10206"
+   "msg": "ECB FM.D.U2.EUR.4F.KR.DFR.LEV | 1999-01-01~2026-12-11 n=10207"
   },
   {
    "source": "eu_mro",
    "ok": true,
-   "msg": "ECB FM.D.U2.EUR.4F.KR.MRR_FR.LEV | 1999-01-01~2026-12-10 n=7175"
+   "msg": "ECB FM.D.U2.EUR.4F.KR.MRR_FR.LEV | 1999-01-01~2026-12-11 n=7176"
   },
   {
    "source": "eu_mlf",
    "ok": true,
-   "msg": "ECB FM.D.U2.EUR.4F.KR.MLFR.LEV | 1999-01-01~2026-12-10 n=10206"
+   "msg": "ECB FM.D.U2.EUR.4F.KR.MLFR.LEV | 1999-01-01~2026-12-11 n=10207"
   },
   {
    "source": "eu_2y",
    "ok": true,
-   "msg": "Bundesbank BBSIS R02XX | 1997-08-07~2026-12-09 n=7449"
+   "msg": "Bundesbank BBSIS R02XX | 1997-08-07~2026-12-10 n=7450"
   },
   {
    "source": "eu_5y",
    "ok": true,
-   "msg": "Bundesbank BBSIS R05XX | 1997-08-07~2026-12-09 n=7449"
+   "msg": "Bundesbank BBSIS R05XX | 1997-08-07~2026-12-10 n=7450"
   },
   {
    "source": "eu_10y",
    "ok": true,
-   "msg": "Bundesbank BBSIS R10XX | 1997-08-07~2026-12-09 n=7449"
+   "msg": "Bundesbank BBSIS R10XX | 1997-08-07~2026-12-10 n=7450"
   },
   {
    "source": "eu_30y",
    "ok": true,
-   "msg": "Bundesbank BBSIS R30XX | 2000-08-01~2026-12-09 n=6697"
+   "msg": "Bundesbank BBSIS R30XX | 2000-08-01~2026-12-10 n=6698"
   },
   {
    "source": "fx_usdjpy",
@@ -154,32 +154,32 @@
   {
    "source": "cr_us_hy",
    "ok": true,
-   "msg": "FRED BAMLH0A0HYM2 | 2023-12-11~2026-12-08 n=785"
+   "msg": "FRED BAMLH0A0HYM2 | 2023-12-11~2026-12-09 n=786"
   },
   {
    "source": "cr_us_ig",
    "ok": true,
-   "msg": "FRED BAMLC0A0CM | 2023-12-11~2026-12-08 n=784"
+   "msg": "FRED BAMLC0A0CM | 2023-12-11~2026-12-09 n=785"
   },
   {
    "source": "cr_us_baa",
    "ok": true,
-   "msg": "FRED BAA10Y | 1986-01-02~2026-12-08 n=10233"
+   "msg": "FRED BAA10Y | 1986-01-02~2026-12-09 n=10234"
   },
   {
    "source": "infl_bei10",
    "ok": true,
-   "msg": "FRED T10YIE | 2003-01-02~2026-12-09 n=5988"
+   "msg": "FRED T10YIE | 2003-01-02~2026-12-10 n=5989"
   },
   {
    "source": "infl_real10",
    "ok": true,
-   "msg": "FRED DFII10 | 2003-01-02~2026-12-08 n=5987"
+   "msg": "FRED DFII10 | 2003-01-02~2026-12-09 n=5988"
   },
   {
    "source": "vol_vix",
    "ok": true,
-   "msg": "FRED VIXCLS | 1990-01-02~2026-12-08 n=9334"
+   "msg": "FRED VIXCLS | 1990-01-02~2026-12-09 n=9335"
   },
   {
    "source": "fx_dxy",
@@ -199,37 +199,37 @@
   {
    "source": "vol_move",
    "ok": true,
-   "msg": "Yahoo ^MOVE | 2002-11-12~2026-12-09 n=5953"
+   "msg": "Yahoo ^MOVE | 2002-11-12~2026-12-10 n=5954"
   },
   {
    "source": "eq_spx",
    "ok": true,
-   "msg": "Yahoo ^GSPC | 1970-01-02~2026-12-09 n=14357"
+   "msg": "Yahoo ^GSPC | 1970-01-02~2026-12-10 n=14358"
   },
   {
    "source": "eq_ndx100",
    "ok": true,
-   "msg": "Yahoo ^NDX | 1985-10-01~2026-12-09 n=10378"
+   "msg": "Yahoo ^NDX | 1985-10-01~2026-12-10 n=10379"
   },
   {
    "source": "eq_ndx",
    "ok": true,
-   "msg": "Yahoo ^IXIC | 1971-02-05~2026-12-09 n=14079"
+   "msg": "Yahoo ^IXIC | 1971-02-05~2026-12-10 n=14080"
   },
   {
    "source": "eq_kospi",
    "ok": true,
-   "msg": "Yahoo ^KS11 | 1996-12-11~2026-12-10 n=7384"
+   "msg": "Yahoo ^KS11 | 1996-12-11~2026-12-11 n=7385"
   },
   {
    "source": "eq_kosdaq",
    "ok": true,
-   "msg": "Yahoo ^KQ11 | 2000-10-16~2026-12-10 n=6445"
+   "msg": "Yahoo ^KQ11 | 2000-10-16~2026-12-11 n=6446"
   },
   {
    "source": "eq_nikkei",
    "ok": true,
-   "msg": "Yahoo ^N225 | 1970-01-05~2026-12-10 n=13999"
+   "msg": "Yahoo ^N225 | 1970-01-05~2026-12-11 n=14000"
   },
   {
    "source": "eq_sx5e",
@@ -244,12 +244,12 @@
   {
    "source": "m_us_cpi",
    "ok": true,
-   "msg": "FRED CPIAUCSL YoY | 1948-01-01~2026-10-01 n=945"
+   "msg": "FRED CPIAUCSL YoY | 1948-01-01~2026-11-01 n=946"
   },
   {
    "source": "m_us_core",
    "ok": true,
-   "msg": "FRED CPILFESL YoY | 1958-01-01~2026-10-01 n=825"
+   "msg": "FRED CPILFESL YoY | 1958-01-01~2026-11-01 n=826"
   },
   {
    "source": "m_us_pce",
@@ -274,7 +274,7 @@
   {
    "source": "m_us_fedbs",
    "ok": true,
-   "msg": "FRED WALCL (weekly, 조달러) | 2002-12-18~2026-12-02 n=1251"
+   "msg": "FRED WALCL (weekly, 조달러) | 2002-12-18~2026-12-09 n=1252"
   },
   {
    "source": "kr_corp_aa",
@@ -309,7 +309,7 @@
   {
    "source": "btc",
    "ok": true,
-   "msg": "Yahoo BTC-USD | 2014-09-17~2026-12-10 n=4468"
+   "msg": "Yahoo BTC-USD | 2014-09-17~2026-12-11 n=4468"
   }
  ]
 }
