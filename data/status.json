@@ -1,35 +1,35 @@
 {
- "updated": "2026-12-11T20:28:36.864357+09:00",
+ "updated": "2026-12-12T11:44:38.962958+09:00",
  "log": [
   {
    "source": "us_policy",
    "ok": true,
-   "msg": "FRED DFEDTAR+DFEDTARU | 1982-09-27~2026-12-09 n=16145"
+   "msg": "FRED DFEDTAR+DFEDTARU | 1982-09-27~2026-12-11 n=16147"
   },
   {
    "source": "us_eff",
    "ok": true,
-   "msg": "FRED DFF | 1954-07-01~2026-12-09 n=26460"
+   "msg": "FRED DFF | 1954-07-01~2026-12-10 n=26461"
   },
   {
    "source": "us_2y",
    "ok": true,
-   "msg": "FRED DGS2 | 1976-06-01~2026-12-09 n=12627"
+   "msg": "FRED DGS2 | 1976-06-01~2026-12-10 n=12628"
   },
   {
    "source": "us_5y",
    "ok": true,
-   "msg": "FRED DGS5 | 1962-01-02~2026-12-09 n=16219"
+   "msg": "FRED DGS5 | 1962-01-02~2026-12-10 n=16220"
   },
   {
    "source": "us_10y",
    "ok": true,
-   "msg": "FRED DGS10 | 1962-01-02~2026-12-09 n=16219"
+   "msg": "FRED DGS10 | 1962-01-02~2026-12-10 n=16220"
   },
   {
    "source": "us_30y",
    "ok": true,
-   "msg": "FRED DGS30 | 1977-02-15~2026-12-09 n=12449"
+   "msg": "FRED DGS30 | 1977-02-15~2026-12-10 n=12450"
   },
   {
    "source": "kr_policy",
@@ -94,37 +94,37 @@
   {
    "source": "eu_dfr",
    "ok": true,
-   "msg": "ECB FM.D.U2.EUR.4F.KR.DFR.LEV | 1999-01-01~2026-12-11 n=10207"
+   "msg": "ECB FM.D.U2.EUR.4F.KR.DFR.LEV | 1999-01-01~2026-12-12 n=10208"
   },
   {
    "source": "eu_mro",
    "ok": true,
-   "msg": "ECB FM.D.U2.EUR.4F.KR.MRR_FR.LEV | 1999-01-01~2026-12-11 n=7176"
+   "msg": "ECB FM.D.U2.EUR.4F.KR.MRR_FR.LEV | 1999-01-01~2026-12-12 n=7177"
   },
   {
    "source": "eu_mlf",
    "ok": true,
-   "msg": "ECB FM.D.U2.EUR.4F.KR.MLFR.LEV | 1999-01-01~2026-12-11 n=10207"
+   "msg": "ECB FM.D.U2.EUR.4F.KR.MLFR.LEV | 1999-01-01~2026-12-12 n=10208"
   },
   {
    "source": "eu_2y",
    "ok": true,
-   "msg": "Bundesbank BBSIS R02XX | 1997-08-07~2026-12-10 n=7450"
+   "msg": "Bundesbank BBSIS R02XX | 1997-08-07~2026-12-11 n=7451"
   },
   {
    "source": "eu_5y",
    "ok": true,
-   "msg": "Bundesbank BBSIS R05XX | 1997-08-07~2026-12-10 n=7450"
+   "msg": "Bundesbank BBSIS R05XX | 1997-08-07~2026-12-11 n=7451"
   },
   {
    "source": "eu_10y",
    "ok": true,
-   "msg": "Bundesbank BBSIS R10XX | 1997-08-07~2026-12-10 n=7450"
+   "msg": "Bundesbank BBSIS R10XX | 1997-08-07~2026-12-11 n=7451"
   },
   {
    "source": "eu_30y",
    "ok": true,
-   "msg": "Bundesbank BBSIS R30XX | 2000-08-01~2026-12-10 n=6698"
+   "msg": "Bundesbank BBSIS R30XX | 2000-08-01~2026-12-11 n=6699"
   },
   {
    "source": "fx_usdjpy",
@@ -154,32 +154,32 @@
   {
    "source": "cr_us_hy",
    "ok": true,
-   "msg": "FRED BAMLH0A0HYM2 | 2023-12-11~2026-12-09 n=786"
+   "msg": "FRED BAMLH0A0HYM2 | 2023-12-12~2026-12-10 n=786"
   },
   {
    "source": "cr_us_ig",
    "ok": true,
-   "msg": "FRED BAMLC0A0CM | 2023-12-11~2026-12-09 n=785"
+   "msg": "FRED BAMLC0A0CM | 2023-12-12~2026-12-10 n=785"
   },
   {
    "source": "cr_us_baa",
    "ok": true,
-   "msg": "FRED BAA10Y | 1986-01-02~2026-12-09 n=10234"
+   "msg": "FRED BAA10Y | 1986-01-02~2026-12-10 n=10235"
   },
   {
    "source": "infl_bei10",
    "ok": true,
-   "msg": "FRED T10YIE | 2003-01-02~2026-12-10 n=5989"
+   "msg": "FRED T10YIE | 2003-01-02~2026-12-11 n=5990"
   },
   {
    "source": "infl_real10",
    "ok": true,
-   "msg": "FRED DFII10 | 2003-01-02~2026-12-09 n=5988"
+   "msg": "FRED DFII10 | 2003-01-02~2026-12-10 n=5989"
   },
   {
    "source": "vol_vix",
    "ok": true,
-   "msg": "FRED VIXCLS | 1990-01-02~2026-12-09 n=9335"
+   "msg": "FRED VIXCLS | 1990-01-02~2026-12-10 n=9336"
   },
   {
    "source": "fx_dxy",
@@ -199,22 +199,22 @@
   {
    "source": "vol_move",
    "ok": true,
-   "msg": "Yahoo ^MOVE | 2002-11-12~2026-12-10 n=5954"
+   "msg": "Yahoo ^MOVE | 2002-11-12~2026-12-11 n=5955"
   },
   {
    "source": "eq_spx",
    "ok": true,
-   "msg": "Yahoo ^GSPC | 1970-01-02~2026-12-10 n=14358"
+   "msg": "Yahoo ^GSPC | 1970-01-02~2026-12-11 n=14359"
   },
   {
    "source": "eq_ndx100",
    "ok": true,
-   "msg": "Yahoo ^NDX | 1985-10-01~2026-12-10 n=10379"
+   "msg": "Yahoo ^NDX | 1985-10-01~2026-12-11 n=10380"
   },
   {
    "source": "eq_ndx",
    "ok": true,
-   "msg": "Yahoo ^IXIC | 1971-02-05~2026-12-10 n=14080"
+   "msg": "Yahoo ^IXIC | 1971-02-05~2026-12-11 n=14081"
   },
   {
    "source": "eq_kospi",
@@ -309,7 +309,7 @@
   {
    "source": "btc",
    "ok": true,
-   "msg": "Yahoo BTC-USD | 2014-09-17~2026-12-11 n=4469"
+   "msg": "Yahoo BTC-USD | 2014-09-17~2026-12-12 n=4469"
   }
  ]
 }
