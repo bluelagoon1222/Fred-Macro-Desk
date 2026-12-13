@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-12T20:47:12.263923+09:00",
+ "updated": "2026-12-13T18:31:13.042068+09:00",
  "log": [
   {
    "source": "us_policy",
    "ok": true,
-   "msg": "FRED DFEDTAR+DFEDTARU | 1982-09-27~2026-12-11 n=16147"
+   "msg": "FRED DFEDTAR+DFEDTARU | 1982-09-27~2026-12-12 n=16148"
   },
   {
    "source": "us_eff",
@@ -34,7 +34,7 @@
   {
    "source": "kr_policy",
    "ok": true,
-   "msg": "ECOS 722Y001 0101000 (D) | 1999-05-06~2026-12-10 n=10080"
+   "msg": "ECOS 722Y001 0101000 (D) | 1999-05-06~2026-12-11 n=10081"
   },
   {
    "source": "kr_2y",
@@ -94,17 +94,17 @@
   {
    "source": "eu_dfr",
    "ok": true,
-   "msg": "ECB FM.D.U2.EUR.4F.KR.DFR.LEV | 1999-01-01~2026-12-12 n=10208"
+   "msg": "ECB FM.D.U2.EUR.4F.KR.DFR.LEV | 1999-01-01~2026-12-13 n=10209"
   },
   {
    "source": "eu_mro",
    "ok": true,
-   "msg": "ECB FM.D.U2.EUR.4F.KR.MRR_FR.LEV | 1999-01-01~2026-12-12 n=7177"
+   "msg": "ECB FM.D.U2.EUR.4F.KR.MRR_FR.LEV | 1999-01-01~2026-12-13 n=7178"
   },
   {
    "source": "eu_mlf",
    "ok": true,
-   "msg": "ECB FM.D.U2.EUR.4F.KR.MLFR.LEV | 1999-01-01~2026-12-12 n=10208"
+   "msg": "ECB FM.D.U2.EUR.4F.KR.MLFR.LEV | 1999-01-01~2026-12-13 n=10209"
   },
   {
    "source": "eu_2y",
@@ -309,7 +309,7 @@
   {
    "source": "btc",
    "ok": true,
-   "msg": "Yahoo BTC-USD | 2014-09-17~2026-12-12 n=4470"
+   "msg": "Yahoo BTC-USD | 2014-09-17~2026-12-13 n=4471"
   }
  ]
 }
