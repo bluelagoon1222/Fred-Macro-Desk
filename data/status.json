@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-16T18:44:45.401459+09:00",
+ "updated": "2026-12-17T04:34:48.173761+09:00",
  "log": [
   {
    "source": "us_policy",
    "ok": true,
-   "msg": "FRED DFEDTAR+DFEDTARU | 1982-09-27~2026-12-15 n=16151"
+   "msg": "FRED DFEDTAR+DFEDTARU | 1982-09-27~2026-12-16 n=16152"
   },
   {
    "source": "us_eff",
@@ -109,22 +109,22 @@
   {
    "source": "eu_2y",
    "ok": true,
-   "msg": "Bundesbank BBSIS R02XX | 1997-08-07~2026-12-15 n=7453"
+   "msg": "Bundesbank BBSIS R02XX | 1997-08-07~2026-12-16 n=7454"
   },
   {
    "source": "eu_5y",
    "ok": true,
-   "msg": "Bundesbank BBSIS R05XX | 1997-08-07~2026-12-15 n=7453"
+   "msg": "Bundesbank BBSIS R05XX | 1997-08-07~2026-12-16 n=7454"
   },
   {
    "source": "eu_10y",
    "ok": true,
-   "msg": "Bundesbank BBSIS R10XX | 1997-08-07~2026-12-15 n=7453"
+   "msg": "Bundesbank BBSIS R10XX | 1997-08-07~2026-12-16 n=7454"
   },
   {
    "source": "eu_30y",
    "ok": true,
-   "msg": "Bundesbank BBSIS R30XX | 2000-08-01~2026-12-15 n=6701"
+   "msg": "Bundesbank BBSIS R30XX | 2000-08-01~2026-12-16 n=6702"
   },
   {
    "source": "fx_usdjpy",
@@ -154,12 +154,12 @@
   {
    "source": "cr_us_hy",
    "ok": true,
-   "msg": "FRED BAMLH0A0HYM2 | 2023-12-18~2026-12-14 n=784"
+   "msg": "FRED BAMLH0A0HYM2 | 2023-12-18~2026-12-15 n=785"
   },
   {
    "source": "cr_us_ig",
    "ok": true,
-   "msg": "FRED BAMLC0A0CM | 2023-12-18~2026-12-14 n=783"
+   "msg": "FRED BAMLC0A0CM | 2023-12-18~2026-12-15 n=784"
   },
   {
    "source": "cr_us_baa",
@@ -179,12 +179,12 @@
   {
    "source": "vol_vix",
    "ok": true,
-   "msg": "FRED VIXCLS | 1990-01-02~2026-12-14 n=9338"
+   "msg": "FRED VIXCLS | 1990-01-02~2026-12-15 n=9339"
   },
   {
    "source": "fx_dxy",
    "ok": true,
-   "msg": "Yahoo DX-Y.NYB | 1971-01-04~2026-12-16 n=14207"
+   "msg": "Yahoo DX-Y.NYB | 1971-01-04~2026-12-16 n=14208"
   },
   {
    "source": "silver",
@@ -199,42 +199,42 @@
   {
    "source": "vol_move",
    "ok": true,
-   "msg": "Yahoo ^MOVE | 2002-11-12~2026-12-14 n=5956"
+   "msg": "Yahoo ^MOVE | 2002-11-12~2026-12-16 n=5958"
   },
   {
    "source": "eq_spx",
    "ok": true,
-   "msg": "Yahoo ^GSPC | 1970-01-02~2026-12-14 n=14360"
+   "msg": "Yahoo ^GSPC | 1970-01-02~2026-12-16 n=14362"
   },
   {
    "source": "eq_ndx100",
    "ok": true,
-   "msg": "Yahoo ^NDX | 1985-10-01~2026-12-14 n=10381"
+   "msg": "Yahoo ^NDX | 1985-10-01~2026-12-16 n=10383"
   },
   {
    "source": "eq_ndx",
    "ok": true,
-   "msg": "Yahoo ^IXIC | 1971-02-05~2026-12-14 n=14082"
+   "msg": "Yahoo ^IXIC | 1971-02-05~2026-12-16 n=14084"
   },
   {
    "source": "eq_kospi",
    "ok": true,
-   "msg": "Yahoo ^KS11 | 1996-12-11~2026-12-16 n=7387"
+   "msg": "Yahoo ^KS11 | 1996-12-11~2026-12-15 n=7387"
   },
   {
    "source": "eq_kosdaq",
    "ok": true,
-   "msg": "Yahoo ^KQ11 | 2000-10-16~2026-12-16 n=6448"
+   "msg": "Yahoo ^KQ11 | 2000-10-16~2026-12-15 n=6448"
   },
   {
    "source": "eq_nikkei",
    "ok": true,
-   "msg": "Yahoo ^N225 | 1970-01-05~2026-12-16 n=14002"
+   "msg": "Yahoo ^N225 | 1970-01-05~2026-12-15 n=14002"
   },
   {
    "source": "eq_sx5e",
    "ok": true,
-   "msg": "Yahoo ^STOXX50E | 2007-03-30~2026-12-16 n=4943"
+   "msg": "Yahoo ^STOXX50E | 2007-03-30~2026-12-16 n=4944"
   },
   {
    "source": "vol_fg",
