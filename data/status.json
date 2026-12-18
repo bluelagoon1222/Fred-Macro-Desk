@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-18T10:18:42.505551+09:00",
+ "updated": "2026-12-19T00:54:11.182137+09:00",
  "log": [
   {
    "source": "us_policy",
    "ok": true,
-   "msg": "FRED DFEDTAR+DFEDTARU | 1982-09-27~2026-12-17 n=16153"
+   "msg": "FRED DFEDTAR+DFEDTARU | 1982-09-27~2026-12-18 n=16154"
   },
   {
    "source": "us_eff",
@@ -39,27 +39,27 @@
   {
    "source": "kr_2y",
    "ok": true,
-   "msg": "ECOS 817Y002 010195000 (D) | 2021-03-10~2026-12-17 n=1422"
+   "msg": "ECOS 817Y002 010195000 (D) | 2021-03-10~2026-12-18 n=1423"
   },
   {
    "source": "kr_3y",
    "ok": true,
-   "msg": "ECOS 817Y002 010200000 (D) | 1998-11-13~2026-12-17 n=6962"
+   "msg": "ECOS 817Y002 010200000 (D) | 1998-11-13~2026-12-18 n=6963"
   },
   {
    "source": "kr_5y",
    "ok": true,
-   "msg": "ECOS 817Y002 010200001 (D) | 2000-01-04~2026-12-17 n=6673"
+   "msg": "ECOS 817Y002 010200001 (D) | 2000-01-04~2026-12-18 n=6674"
   },
   {
    "source": "kr_10y",
    "ok": true,
-   "msg": "ECOS 817Y002 010210000 (D) | 2000-12-18~2026-12-17 n=6438"
+   "msg": "ECOS 817Y002 010210000 (D) | 2000-12-18~2026-12-18 n=6439"
   },
   {
    "source": "kr_30y",
    "ok": true,
-   "msg": "ECOS 817Y002 010230000 (D) | 2012-09-11~2026-12-17 n=3517"
+   "msg": "ECOS 817Y002 010230000 (D) | 2012-09-11~2026-12-18 n=3518"
   },
   {
    "source": "fx_usdkrw",
@@ -109,22 +109,22 @@
   {
    "source": "eu_2y",
    "ok": true,
-   "msg": "Bundesbank BBSIS R02XX | 1997-08-07~2026-12-17 n=7455"
+   "msg": "Bundesbank BBSIS R02XX | 1997-08-07~2026-12-18 n=7456"
   },
   {
    "source": "eu_5y",
    "ok": true,
-   "msg": "Bundesbank BBSIS R05XX | 1997-08-07~2026-12-17 n=7455"
+   "msg": "Bundesbank BBSIS R05XX | 1997-08-07~2026-12-18 n=7456"
   },
   {
    "source": "eu_10y",
    "ok": true,
-   "msg": "Bundesbank BBSIS R10XX | 1997-08-07~2026-12-17 n=7455"
+   "msg": "Bundesbank BBSIS R10XX | 1997-08-07~2026-12-18 n=7456"
   },
   {
    "source": "eu_30y",
    "ok": true,
-   "msg": "Bundesbank BBSIS R30XX | 2000-08-01~2026-12-17 n=6703"
+   "msg": "Bundesbank BBSIS R30XX | 2000-08-01~2026-12-18 n=6704"
   },
   {
    "source": "fx_usdjpy",
@@ -179,67 +179,67 @@
   {
    "source": "vol_vix",
    "ok": true,
-   "msg": "FRED VIXCLS | 1990-01-02~2026-12-16 n=9340"
+   "msg": "FRED VIXCLS | 1990-01-02~2026-12-17 n=9341"
   },
   {
    "source": "fx_dxy",
    "ok": true,
-   "msg": "Yahoo DX-Y.NYB | 1971-01-04~2026-12-17 n=14209"
+   "msg": "Yahoo DX-Y.NYB | 1971-01-04~2026-12-18 n=14210"
   },
   {
    "source": "silver",
    "ok": true,
-   "msg": "Yahoo SI=F | 2000-08-29~2026-12-17 n=6601"
+   "msg": "Yahoo SI=F | 2000-08-29~2026-12-18 n=6602"
   },
   {
    "source": "copper",
    "ok": true,
-   "msg": "Yahoo HG=F | 2000-08-29~2026-12-17 n=6604"
+   "msg": "Yahoo HG=F | 2000-08-29~2026-12-18 n=6605"
   },
   {
    "source": "vol_move",
    "ok": true,
-   "msg": "Yahoo ^MOVE | 2002-11-12~2026-12-17 n=5959"
+   "msg": "Yahoo ^MOVE | 2002-11-12~2026-12-18 n=5960"
   },
   {
    "source": "eq_spx",
    "ok": true,
-   "msg": "Yahoo ^GSPC | 1970-01-02~2026-12-17 n=14363"
+   "msg": "Yahoo ^GSPC | 1970-01-02~2026-12-18 n=14364"
   },
   {
    "source": "eq_ndx100",
    "ok": true,
-   "msg": "Yahoo ^NDX | 1985-10-01~2026-12-17 n=10384"
+   "msg": "Yahoo ^NDX | 1985-10-01~2026-12-18 n=10385"
   },
   {
    "source": "eq_ndx",
    "ok": true,
-   "msg": "Yahoo ^IXIC | 1971-02-05~2026-12-17 n=14085"
+   "msg": "Yahoo ^IXIC | 1971-02-05~2026-12-18 n=14086"
   },
   {
    "source": "eq_kospi",
    "ok": true,
-   "msg": "Yahoo ^KS11 | 1996-12-11~2026-12-18 n=7389"
+   "msg": "Yahoo ^KS11 | 1996-12-11~2026-12-17 n=7389"
   },
   {
    "source": "eq_kosdaq",
    "ok": true,
-   "msg": "Yahoo ^KQ11 | 2000-10-16~2026-12-18 n=6450"
+   "msg": "Yahoo ^KQ11 | 2000-10-16~2026-12-17 n=6450"
   },
   {
    "source": "eq_nikkei",
    "ok": true,
-   "msg": "Yahoo ^N225 | 1970-01-05~2026-12-18 n=14004"
+   "msg": "Yahoo ^N225 | 1970-01-05~2026-12-17 n=14004"
   },
   {
    "source": "eq_sx5e",
    "ok": true,
-   "msg": "Yahoo ^STOXX50E | 2007-03-30~2026-12-16 n=4944"
+   "msg": "Yahoo ^STOXX50E | 2007-03-30~2026-12-18 n=4946"
   },
   {
    "source": "vol_fg",
    "ok": true,
-   "msg": "CNN Fear & Greed | 2020-07-15~2026-12-17 n=1616"
+   "msg": "CNN Fear & Greed | 2020-07-15~2026-12-18 n=1617"
   },
   {
    "source": "m_us_cpi",
@@ -279,7 +279,7 @@
   {
    "source": "kr_corp_aa",
    "ok": true,
-   "msg": "ECOS 817Y002 010300000 (D) | 1995-01-03~2026-12-17 n=8112"
+   "msg": "ECOS 817Y002 010300000 (D) | 1995-01-03~2026-12-18 n=8113"
   },
   {
    "source": "m_kr_cpi",
@@ -304,12 +304,12 @@
   {
    "source": "gold",
    "ok": true,
-   "msg": "Yahoo GC=F | 2000-08-29~2026-12-17 n=6600"
+   "msg": "Yahoo GC=F | 2000-08-29~2026-12-18 n=6601"
   },
   {
    "source": "btc",
    "ok": true,
-   "msg": "Yahoo BTC-USD | 2014-09-17~2026-12-18 n=4475"
+   "msg": "Yahoo BTC-USD | 2014-09-17~2026-12-18 n=4476"
   }
  ]
 }
