@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T10:02:03.413360+09:00",
+ "updated": "2026-12-22T04:20:18.845472+09:00",
  "log": [
   {
    "source": "us_policy",
@@ -8,8 +8,8 @@
   },
   {
    "source": "us_eff",
-   "ok": true,
-   "msg": "FRED DFF | 1954-07-01~2026-12-17 n=26468"
+   "ok": false,
+   "msg": "HTTP 403 :: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFF"
   },
   {
    "source": "us_2y",
@@ -23,43 +23,43 @@
   },
   {
    "source": "us_10y",
-   "ok": true,
-   "msg": "FRED DGS10 | 1962-01-02~2026-12-17 n=16225"
+   "ok": false,
+   "msg": "HTTP 403 :: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10"
   },
   {
    "source": "us_30y",
-   "ok": true,
-   "msg": "FRED DGS30 | 1977-02-15~2026-12-17 n=12455"
+   "ok": false,
+   "msg": "HTTP 403 :: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS30"
   },
   {
    "source": "kr_policy",
    "ok": true,
-   "msg": "ECOS 722Y001 0101000 (D) | 1999-05-06~2026-12-18 n=10088"
+   "msg": "ECOS 722Y001 0101000 (D) | 1999-05-06~2026-12-19 n=10089"
   },
   {
    "source": "kr_2y",
    "ok": true,
-   "msg": "ECOS 817Y002 010195000 (D) | 2021-03-10~2026-12-18 n=1423"
+   "msg": "ECOS 817Y002 010195000 (D) | 2021-03-10~2026-12-21 n=1424"
   },
   {
    "source": "kr_3y",
    "ok": true,
-   "msg": "ECOS 817Y002 010200000 (D) | 1998-11-13~2026-12-18 n=6963"
+   "msg": "ECOS 817Y002 010200000 (D) | 1998-11-13~2026-12-21 n=6964"
   },
   {
    "source": "kr_5y",
    "ok": true,
-   "msg": "ECOS 817Y002 010200001 (D) | 2000-01-04~2026-12-18 n=6674"
+   "msg": "ECOS 817Y002 010200001 (D) | 2000-01-04~2026-12-21 n=6675"
   },
   {
    "source": "kr_10y",
    "ok": true,
-   "msg": "ECOS 817Y002 010210000 (D) | 2000-12-18~2026-12-18 n=6439"
+   "msg": "ECOS 817Y002 010210000 (D) | 2000-12-18~2026-12-21 n=6440"
   },
   {
    "source": "kr_30y",
    "ok": true,
-   "msg": "ECOS 817Y002 010230000 (D) | 2012-09-11~2026-12-18 n=3518"
+   "msg": "ECOS 817Y002 010230000 (D) | 2012-09-11~2026-12-21 n=3519"
   },
   {
    "source": "fx_usdkrw",
@@ -109,22 +109,22 @@
   {
    "source": "eu_2y",
    "ok": true,
-   "msg": "Bundesbank BBSIS R02XX | 1997-08-07~2026-12-18 n=7456"
+   "msg": "Bundesbank BBSIS R02XX | 1997-08-07~2026-12-21 n=7457"
   },
   {
    "source": "eu_5y",
    "ok": true,
-   "msg": "Bundesbank BBSIS R05XX | 1997-08-07~2026-12-18 n=7456"
+   "msg": "Bundesbank BBSIS R05XX | 1997-08-07~2026-12-21 n=7457"
   },
   {
    "source": "eu_10y",
    "ok": true,
-   "msg": "Bundesbank BBSIS R10XX | 1997-08-07~2026-12-18 n=7456"
+   "msg": "Bundesbank BBSIS R10XX | 1997-08-07~2026-12-21 n=7457"
   },
   {
    "source": "eu_30y",
    "ok": true,
-   "msg": "Bundesbank BBSIS R30XX | 2000-08-01~2026-12-18 n=6704"
+   "msg": "Bundesbank BBSIS R30XX | 2000-08-01~2026-12-21 n=6705"
   },
   {
    "source": "fx_usdjpy",
@@ -173,78 +173,78 @@
   },
   {
    "source": "infl_real10",
-   "ok": false,
-   "msg": "HTTP 403 :: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10"
+   "ok": true,
+   "msg": "FRED DFII10 | 2003-01-02~2026-12-17 n=5994"
   },
   {
    "source": "vol_vix",
-   "ok": false,
-   "msg": "HTTP 403 :: https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS"
+   "ok": true,
+   "msg": "FRED VIXCLS | 1990-01-02~2026-12-18 n=9342"
   },
   {
    "source": "fx_dxy",
    "ok": true,
-   "msg": "Yahoo DX-Y.NYB | 1971-01-04~2026-12-20 n=14211"
+   "msg": "Yahoo DX-Y.NYB | 1971-01-04~2026-12-21 n=14211"
   },
   {
    "source": "silver",
    "ok": true,
-   "msg": "Yahoo SI=F | 2000-08-29~2026-12-20 n=6603"
+   "msg": "Yahoo SI=F | 2000-08-29~2026-12-21 n=6603"
   },
   {
    "source": "copper",
    "ok": true,
-   "msg": "Yahoo HG=F | 2000-08-29~2026-12-20 n=6606"
+   "msg": "Yahoo HG=F | 2000-08-29~2026-12-21 n=6606"
   },
   {
    "source": "vol_move",
    "ok": true,
-   "msg": "Yahoo ^MOVE | 2002-11-12~2026-12-18 n=5960"
+   "msg": "Yahoo ^MOVE | 2002-11-12~2026-12-21 n=5961"
   },
   {
    "source": "eq_spx",
    "ok": true,
-   "msg": "Yahoo ^GSPC | 1970-01-02~2026-12-18 n=14364"
+   "msg": "Yahoo ^GSPC | 1970-01-02~2026-12-21 n=14365"
   },
   {
    "source": "eq_ndx100",
    "ok": true,
-   "msg": "Yahoo ^NDX | 1985-10-01~2026-12-18 n=10385"
+   "msg": "Yahoo ^NDX | 1985-10-01~2026-12-21 n=10386"
   },
   {
    "source": "eq_ndx",
    "ok": true,
-   "msg": "Yahoo ^IXIC | 1971-02-05~2026-12-18 n=14086"
+   "msg": "Yahoo ^IXIC | 1971-02-05~2026-12-21 n=14087"
   },
   {
    "source": "eq_kospi",
    "ok": true,
-   "msg": "Yahoo ^KS11 | 1996-12-11~2026-12-21 n=7391"
+   "msg": "Yahoo ^KS11 | 1996-12-11~2026-12-18 n=7390"
   },
   {
    "source": "eq_kosdaq",
    "ok": true,
-   "msg": "Yahoo ^KQ11 | 2000-10-16~2026-12-21 n=6452"
+   "msg": "Yahoo ^KQ11 | 2000-10-16~2026-12-18 n=6451"
   },
   {
    "source": "eq_nikkei",
    "ok": true,
-   "msg": "Yahoo ^N225 | 1970-01-05~2026-12-21 n=14006"
+   "msg": "Yahoo ^N225 | 1970-01-05~2026-12-18 n=14005"
   },
   {
    "source": "eq_sx5e",
    "ok": true,
-   "msg": "Yahoo ^STOXX50E | 2007-03-30~2026-12-18 n=4946"
+   "msg": "Yahoo ^STOXX50E | 2007-03-30~2026-12-21 n=4947"
   },
   {
    "source": "vol_fg",
    "ok": true,
-   "msg": "CNN Fear & Greed | 2020-07-15~2026-12-18 n=1617"
+   "msg": "CNN Fear & Greed | 2020-07-15~2026-12-21 n=1618"
   },
   {
    "source": "m_us_cpi",
-   "ok": true,
-   "msg": "FRED CPIAUCSL YoY | 1948-01-01~2026-11-01 n=946"
+   "ok": false,
+   "msg": "HTTP 403 :: https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPIAUCSL"
   },
   {
    "source": "m_us_core",
@@ -263,23 +263,23 @@
   },
   {
    "source": "m_us_nfp",
-   "ok": true,
-   "msg": "FRED PAYEMS MoM | 1939-02-01~2026-11-01 n=1054"
+   "ok": false,
+   "msg": "HTTP 403 :: https://fred.stlouisfed.org/graph/fredgraph.csv?id=PAYEMS"
   },
   {
    "source": "m_us_m2",
-   "ok": true,
-   "msg": "FRED M2SL YoY | 1960-01-01~2026-10-01 n=802"
+   "ok": false,
+   "msg": "HTTP 403 :: https://fred.stlouisfed.org/graph/fredgraph.csv?id=M2SL"
   },
   {
    "source": "m_us_fedbs",
-   "ok": true,
-   "msg": "FRED WALCL (weekly, 조달러) | 2002-12-18~2026-12-16 n=1253"
+   "ok": false,
+   "msg": "HTTP 403 :: https://fred.stlouisfed.org/graph/fredgraph.csv?id=WALCL"
   },
   {
    "source": "kr_corp_aa",
    "ok": true,
-   "msg": "ECOS 817Y002 010300000 (D) | 1995-01-03~2026-12-18 n=8113"
+   "msg": "ECOS 817Y002 010300000 (D) | 1995-01-03~2026-12-21 n=8114"
   },
   {
    "source": "m_kr_cpi",
@@ -304,12 +304,12 @@
   {
    "source": "gold",
    "ok": true,
-   "msg": "Yahoo GC=F | 2000-08-29~2026-12-20 n=6602"
+   "msg": "Yahoo GC=F | 2000-08-29~2026-12-21 n=6602"
   },
   {
    "source": "btc",
    "ok": true,
-   "msg": "Yahoo BTC-USD | 2014-09-17~2026-12-21 n=4478"
+   "msg": "Yahoo BTC-USD | 2014-09-17~2026-12-21 n=4479"
   }
  ]
 }
