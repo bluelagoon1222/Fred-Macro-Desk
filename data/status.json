@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T01:44:18.855247+09:00",
+ "updated": "2026-12-25T11:17:47.767393+09:00",
  "log": [
   {
    "source": "us_policy",
@@ -69,42 +69,42 @@
   {
    "source": "jp_2y",
    "ok": true,
-   "msg": "MOF JGB 2Y | 1974-09-24~2026-12-23 n=13005"
+   "msg": "MOF JGB 2Y | 1974-09-24~2026-12-24 n=13006"
   },
   {
    "source": "jp_5y",
    "ok": true,
-   "msg": "MOF JGB 5Y | 1974-09-24~2026-12-23 n=13366"
+   "msg": "MOF JGB 5Y | 1974-09-24~2026-12-24 n=13367"
   },
   {
    "source": "jp_10y",
    "ok": true,
-   "msg": "MOF JGB 10Y | 1986-07-05~2026-12-23 n=10005"
+   "msg": "MOF JGB 10Y | 1986-07-05~2026-12-24 n=10006"
   },
   {
    "source": "jp_30y",
    "ok": true,
-   "msg": "MOF JGB 30Y | 1999-09-02~2026-12-23 n=6689"
+   "msg": "MOF JGB 30Y | 1999-09-02~2026-12-24 n=6690"
   },
   {
    "source": "jp_policy",
    "ok": true,
-   "msg": "BOJ API FM01 STRDCLUCON (daily) | 1998-01-05~2026-12-22 n=7100"
+   "msg": "BOJ API FM01 STRDCLUCON (daily) | 1998-01-05~2026-12-23 n=7101"
   },
   {
    "source": "eu_dfr",
    "ok": true,
-   "msg": "ECB FM.D.U2.EUR.4F.KR.DFR.LEV | 1999-01-01~2026-12-24 n=10220"
+   "msg": "ECB FM.D.U2.EUR.4F.KR.DFR.LEV | 1999-01-01~2026-12-25 n=10221"
   },
   {
    "source": "eu_mro",
    "ok": true,
-   "msg": "ECB FM.D.U2.EUR.4F.KR.MRR_FR.LEV | 1999-01-01~2026-12-24 n=7189"
+   "msg": "ECB FM.D.U2.EUR.4F.KR.MRR_FR.LEV | 1999-01-01~2026-12-25 n=7190"
   },
   {
    "source": "eu_mlf",
    "ok": true,
-   "msg": "ECB FM.D.U2.EUR.4F.KR.MLFR.LEV | 1999-01-01~2026-12-24 n=10220"
+   "msg": "ECB FM.D.U2.EUR.4F.KR.MLFR.LEV | 1999-01-01~2026-12-25 n=10221"
   },
   {
    "source": "eu_2y",
@@ -154,22 +154,22 @@
   {
    "source": "cr_us_hy",
    "ok": true,
-   "msg": "FRED BAMLH0A0HYM2 | 2023-12-26~2026-12-22 n=785"
+   "msg": "FRED BAMLH0A0HYM2 | 2023-12-26~2026-12-23 n=786"
   },
   {
    "source": "cr_us_ig",
    "ok": true,
-   "msg": "FRED BAMLC0A0CM | 2023-12-26~2026-12-22 n=784"
+   "msg": "FRED BAMLC0A0CM | 2023-12-26~2026-12-23 n=785"
   },
   {
    "source": "cr_us_baa",
    "ok": true,
-   "msg": "FRED BAA10Y | 1986-01-02~2026-12-22 n=10243"
+   "msg": "FRED BAA10Y | 1986-01-02~2026-12-23 n=10244"
   },
   {
    "source": "infl_bei10",
    "ok": true,
-   "msg": "FRED T10YIE | 2003-01-02~2026-12-23 n=5998"
+   "msg": "FRED T10YIE | 2003-01-02~2026-12-24 n=5999"
   },
   {
    "source": "infl_real10",
@@ -229,7 +229,7 @@
   {
    "source": "eq_nikkei",
    "ok": true,
-   "msg": "Yahoo ^N225 | 1970-01-05~2026-12-23 n=14008"
+   "msg": "Yahoo ^N225 | 1970-01-05~2026-12-25 n=14009"
   },
   {
    "source": "eq_sx5e",
@@ -309,7 +309,7 @@
   {
    "source": "btc",
    "ok": true,
-   "msg": "Yahoo BTC-USD | 2014-09-17~2026-12-24 n=4482"
+   "msg": "Yahoo BTC-USD | 2014-09-17~2026-12-25 n=4482"
   }
  ]
 }
