@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T01:45:26.313632+09:00",
+ "updated": "2026-12-26T11:08:09.668502+09:00",
  "log": [
   {
    "source": "us_policy",
@@ -94,17 +94,17 @@
   {
    "source": "eu_dfr",
    "ok": true,
-   "msg": "ECB FM.D.U2.EUR.4F.KR.DFR.LEV | 1999-01-01~2026-12-25 n=10221"
+   "msg": "ECB FM.D.U2.EUR.4F.KR.DFR.LEV | 1999-01-01~2026-12-26 n=10222"
   },
   {
    "source": "eu_mro",
    "ok": true,
-   "msg": "ECB FM.D.U2.EUR.4F.KR.MRR_FR.LEV | 1999-01-01~2026-12-25 n=7190"
+   "msg": "ECB FM.D.U2.EUR.4F.KR.MRR_FR.LEV | 1999-01-01~2026-12-26 n=7191"
   },
   {
    "source": "eu_mlf",
    "ok": true,
-   "msg": "ECB FM.D.U2.EUR.4F.KR.MLFR.LEV | 1999-01-01~2026-12-25 n=10221"
+   "msg": "ECB FM.D.U2.EUR.4F.KR.MLFR.LEV | 1999-01-01~2026-12-26 n=10222"
   },
   {
    "source": "eu_2y",
@@ -309,7 +309,7 @@
   {
    "source": "btc",
    "ok": true,
-   "msg": "Yahoo BTC-USD | 2014-09-17~2026-12-25 n=4483"
+   "msg": "Yahoo BTC-USD | 2014-09-17~2026-12-26 n=4483"
   }
  ]
 }
