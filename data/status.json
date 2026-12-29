@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T05:15:30.140362+09:00",
+ "updated": "2026-12-29T13:09:55.803067+09:00",
  "log": [
   {
    "source": "us_policy",
@@ -9,27 +9,27 @@
   {
    "source": "us_eff",
    "ok": true,
-   "msg": "FRED DFF | 1954-07-01~2026-12-22 n=26473"
+   "msg": "FRED DFF | 1954-07-01~2026-12-25 n=26476"
   },
   {
    "source": "us_2y",
    "ok": true,
-   "msg": "FRED DGS2 | 1976-06-01~2026-12-22 n=12636"
+   "msg": "FRED DGS2 | 1976-06-01~2026-12-24 n=12638"
   },
   {
    "source": "us_5y",
    "ok": true,
-   "msg": "FRED DGS5 | 1962-01-02~2026-12-22 n=16228"
+   "msg": "FRED DGS5 | 1962-01-02~2026-12-24 n=16230"
   },
   {
    "source": "us_10y",
    "ok": true,
-   "msg": "FRED DGS10 | 1962-01-02~2026-12-22 n=16228"
+   "msg": "FRED DGS10 | 1962-01-02~2026-12-24 n=16230"
   },
   {
    "source": "us_30y",
    "ok": true,
-   "msg": "FRED DGS30 | 1977-02-15~2026-12-22 n=12458"
+   "msg": "FRED DGS30 | 1977-02-15~2026-12-24 n=12460"
   },
   {
    "source": "kr_policy",
@@ -64,7 +64,7 @@
   {
    "source": "fx_usdkrw",
    "ok": true,
-   "msg": "ECOS 731Y001 0000001 (D) | 1964-05-04~2026-12-28 n=17577"
+   "msg": "ECOS 731Y001 0000001 (D) | 1964-05-04~2026-12-29 n=17578"
   },
   {
    "source": "jp_2y",
@@ -89,22 +89,22 @@
   {
    "source": "jp_policy",
    "ok": true,
-   "msg": "BOJ API FM01 STRDCLUCON (daily) | 1998-01-05~2026-12-24 n=7102"
+   "msg": "BOJ API FM01 STRDCLUCON (daily) | 1998-01-05~2026-12-25 n=7103"
   },
   {
    "source": "eu_dfr",
    "ok": true,
-   "msg": "ECB FM.D.U2.EUR.4F.KR.DFR.LEV | 1999-01-01~2026-12-28 n=10224"
+   "msg": "ECB FM.D.U2.EUR.4F.KR.DFR.LEV | 1999-01-01~2026-12-29 n=10225"
   },
   {
    "source": "eu_mro",
    "ok": true,
-   "msg": "ECB FM.D.U2.EUR.4F.KR.MRR_FR.LEV | 1999-01-01~2026-12-28 n=7193"
+   "msg": "ECB FM.D.U2.EUR.4F.KR.MRR_FR.LEV | 1999-01-01~2026-12-29 n=7194"
   },
   {
    "source": "eu_mlf",
    "ok": true,
-   "msg": "ECB FM.D.U2.EUR.4F.KR.MLFR.LEV | 1999-01-01~2026-12-28 n=10224"
+   "msg": "ECB FM.D.U2.EUR.4F.KR.MLFR.LEV | 1999-01-01~2026-12-29 n=10225"
   },
   {
    "source": "eu_2y",
@@ -129,17 +129,17 @@
   {
    "source": "fx_usdjpy",
    "ok": true,
-   "msg": "FRED DEXJPUS | 1971-01-04~2026-12-18 n=14027"
+   "msg": "FRED DEXJPUS | 1971-01-04~2026-12-24 n=14031"
   },
   {
    "source": "fx_eurusd",
    "ok": true,
-   "msg": "FRED DEXUSEU | 1999-01-04~2026-12-18 n=7012"
+   "msg": "FRED DEXUSEU | 1999-01-04~2026-12-24 n=7016"
   },
   {
    "source": "fx_usdcny",
    "ok": true,
-   "msg": "FRED DEXCHUS | 1981-01-02~2026-12-18 n=11473"
+   "msg": "FRED DEXCHUS | 1981-01-02~2026-12-24 n=11477"
   },
   {
    "source": "wti",
@@ -169,12 +169,12 @@
   {
    "source": "infl_bei10",
    "ok": true,
-   "msg": "FRED T10YIE | 2003-01-02~2026-12-24 n=5999"
+   "msg": "FRED T10YIE | 2003-01-02~2026-12-28 n=6000"
   },
   {
    "source": "infl_real10",
    "ok": true,
-   "msg": "FRED DFII10 | 2003-01-02~2026-12-22 n=5997"
+   "msg": "FRED DFII10 | 2003-01-02~2026-12-24 n=5999"
   },
   {
    "source": "vol_vix",
@@ -219,17 +219,17 @@
   {
    "source": "eq_kospi",
    "ok": true,
-   "msg": "Yahoo ^KS11 | 1996-12-11~2026-12-24 n=7394"
+   "msg": "Yahoo ^KS11 | 1996-12-11~2026-12-29 n=7396"
   },
   {
    "source": "eq_kosdaq",
    "ok": true,
-   "msg": "Yahoo ^KQ11 | 2000-10-16~2026-12-24 n=6455"
+   "msg": "Yahoo ^KQ11 | 2000-10-16~2026-12-29 n=6457"
   },
   {
    "source": "eq_nikkei",
    "ok": true,
-   "msg": "Yahoo ^N225 | 1970-01-05~2026-12-25 n=14010"
+   "msg": "Yahoo ^N225 | 1970-01-05~2026-12-29 n=14012"
   },
   {
    "source": "eq_sx5e",
@@ -274,7 +274,7 @@
   {
    "source": "m_us_fedbs",
    "ok": true,
-   "msg": "FRED WALCL (weekly, 조달러) | 2002-12-18~2026-12-16 n=1253"
+   "msg": "FRED WALCL (weekly, 조달러) | 2002-12-18~2026-12-23 n=1254"
   },
   {
    "source": "kr_corp_aa",
@@ -294,7 +294,7 @@
   {
    "source": "m_kr_exp",
    "ok": true,
-   "msg": "ECOS 901Y118 3.2.1. 수출입 총괄 / 수출금액 YoY | 2001-01-01~2026-10-01 n=310"
+   "msg": "ECOS 901Y118 3.2.1. 수출입 총괄 / 수출금액 YoY | 2001-01-01~2026-11-01 n=311"
   },
   {
    "source": "kr_exports candidates",
@@ -309,7 +309,7 @@
   {
    "source": "btc",
    "ok": true,
-   "msg": "Yahoo BTC-USD | 2014-09-17~2026-12-28 n=4486"
+   "msg": "Yahoo BTC-USD | 2014-09-17~2026-12-29 n=4486"
   }
  ]
 }
