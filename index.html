@@ -88,6 +88,7 @@ input[type=date]{background:#0c111b;color:var(--tx);border:1.5px solid #3f4c68;b
 .dt td:first-child,.dt th:first-child{text-align:left;position:sticky;left:0;background:var(--card);z-index:1}
 .dt th:first-child{z-index:3}
 .dt tr.grp td{color:var(--acc);font-weight:800;text-align:left;padding-top:14px;font-size:15.5px}
+.flag{height:1em;width:auto;vertical-align:-.12em;margin-right:6px;border:1px solid #D0D5DD;border-radius:2px;box-sizing:content-box}
 .dt td.nm button{background:transparent;border:0;padding:0;display:inline-flex;align-items:center;gap:8px;font-size:15px;color:var(--tx);text-align:left}
 .dt td.nm .mk{width:18px;height:18px;border-radius:5px;border:2px solid #6b7894;display:inline-flex;align-items:center;justify-content:center;font-size:12px;font-weight:900;color:#111}
 .dt tr.on td.nm button{font-weight:800}
@@ -177,7 +178,9 @@ footer{color:var(--sub);font-size:14px;padding:10px 24px 34px;max-width:1500px;m
 <footer id="foot"></footer>
 
 <script>
-const COUNTRIES=[["US","🇺🇸 미국"],["KR","🇰🇷 한국"],["JP","🇯🇵 일본"],["EU","🇪🇺 유럽"]];
+// 국기는 허브 공용 SVG(/icons/flags). Windows는 국기 이모지를 "US"·"KR" 글자로 보여 준다(2026-12-30)
+const COUNTRIES=[["US","미국"],["KR","한국"],["JP","일본"],["EU","유럽"]];
+const FLAG=g=>`<img class="flag" src="/icons/flags/${g.toLowerCase()}.svg" alt="">`;
 const KINDS=[["policy","정책금리"],["2Y","2년"],["5Y","5년"],["10Y","10년"],["30Y","30년"]];
 const PERIODS=[["1M","1개월",30],["3M","3개월",91],["6M","6개월",182],["YTD","연초 이후",0],["1Y","1년",365],["3Y","3년",1095],["5Y","5년",1826],["10Y","10년",3652],["20Y","20년",7305],["MAX","최대",-1]];
 const MODES=[["raw","원래 값"],["idx","지수화 (시작=100)"],["pct","변화율 %"],["bp","금리 bp 변화"]];
@@ -235,7 +238,7 @@ function tgBtn(s){return `<button class="tg ${s.ok?'':'na'}" data-id="${s.id}" $
 
 function buildUI(){
  let h='<tr><th></th>'+KINDS.map(k=>`<th><button data-col="${k[0]}" title="${k[1]} 4개국 한꺼번에 선택">${k[1]} ▾</button></th>`).join('')+'</tr>';
- COUNTRIES.forEach(([g,gn])=>{h+=`<tr><th><button data-row="${g}" title="${gn} 금리 한꺼번에 선택">${gn} ▸</button></th>`+KINDS.map(([k])=>{const s=findCell(g,k);return s?`<td><button class="cell" data-id="${s.id}" ${s.ok?'':'disabled'} title="${s.name}${s.ok?'':' (수집 실패)'}">＋</button></td>`:'<td><button class="cell" disabled>-</button></td>'}).join('')+'</tr>'});
+ COUNTRIES.forEach(([g,gn])=>{h+=`<tr><th><button data-row="${g}" title="${gn} 금리 한꺼번에 선택">${FLAG(g)}${gn} ▸</button></th>`+KINDS.map(([k])=>{const s=findCell(g,k);return s?`<td><button class="cell" data-id="${s.id}" ${s.ok?'':'disabled'} title="${s.name}${s.ok?'':' (수집 실패)'}">＋</button></td>`:'<td><button class="cell" disabled>-</button></td>'}).join('')+'</tr>'});
  $('mx').innerHTML=h;
  $('mx').onclick=e=>{const t=e.target.closest('button');if(!t)return;
   if(t.dataset.id){toggle(t.dataset.id);return}
