@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T02:13:53.146569+09:00",
+ "updated": "2026-12-31T11:21:21.303064+09:00",
  "log": [
   {
    "source": "us_policy",
@@ -9,27 +9,27 @@
   {
    "source": "us_eff",
    "ok": true,
-   "msg": "FRED DFF | 1954-07-01~2026-12-28 n=26479"
+   "msg": "FRED DFF | 1954-07-01~2026-12-29 n=26480"
   },
   {
    "source": "us_2y",
    "ok": true,
-   "msg": "FRED DGS2 | 1976-06-01~2026-12-28 n=12639"
+   "msg": "FRED DGS2 | 1976-06-01~2026-12-29 n=12640"
   },
   {
    "source": "us_5y",
    "ok": true,
-   "msg": "FRED DGS5 | 1962-01-02~2026-12-28 n=16231"
+   "msg": "FRED DGS5 | 1962-01-02~2026-12-29 n=16232"
   },
   {
    "source": "us_10y",
    "ok": true,
-   "msg": "FRED DGS10 | 1962-01-02~2026-12-28 n=16231"
+   "msg": "FRED DGS10 | 1962-01-02~2026-12-29 n=16232"
   },
   {
    "source": "us_30y",
    "ok": true,
-   "msg": "FRED DGS30 | 1977-02-15~2026-12-28 n=12461"
+   "msg": "FRED DGS30 | 1977-02-15~2026-12-29 n=12462"
   },
   {
    "source": "kr_policy",
@@ -64,7 +64,7 @@
   {
    "source": "fx_usdkrw",
    "ok": true,
-   "msg": "ECOS 731Y001 0000001 (D) | 1964-05-04~2026-12-30 n=17579"
+   "msg": "ECOS 731Y001 0000001 (D) | 1964-05-04~2026-12-31 n=17580"
   },
   {
    "source": "jp_2y",
@@ -94,17 +94,17 @@
   {
    "source": "eu_dfr",
    "ok": true,
-   "msg": "ECB FM.D.U2.EUR.4F.KR.DFR.LEV | 1999-01-01~2026-12-30 n=10226"
+   "msg": "ECB FM.D.U2.EUR.4F.KR.DFR.LEV | 1999-01-01~2026-12-31 n=10227"
   },
   {
    "source": "eu_mro",
    "ok": true,
-   "msg": "ECB FM.D.U2.EUR.4F.KR.MRR_FR.LEV | 1999-01-01~2026-12-30 n=7195"
+   "msg": "ECB FM.D.U2.EUR.4F.KR.MRR_FR.LEV | 1999-01-01~2026-12-31 n=7196"
   },
   {
    "source": "eu_mlf",
    "ok": true,
-   "msg": "ECB FM.D.U2.EUR.4F.KR.MLFR.LEV | 1999-01-01~2026-12-30 n=10226"
+   "msg": "ECB FM.D.U2.EUR.4F.KR.MLFR.LEV | 1999-01-01~2026-12-31 n=10227"
   },
   {
    "source": "eu_2y",
@@ -144,12 +144,12 @@
   {
    "source": "wti",
    "ok": true,
-   "msg": "FRED DCOILWTICO | 1986-01-02~2026-12-22 n=9571"
+   "msg": "FRED DCOILWTICO | 1986-01-02~2026-12-29 n=9575"
   },
   {
    "source": "brent",
    "ok": true,
-   "msg": "FRED DCOILBRENTEU | 1987-05-20~2026-12-22 n=9157"
+   "msg": "FRED DCOILBRENTEU | 1987-05-20~2026-12-29 n=9160"
   },
   {
    "source": "cr_us_hy",
@@ -164,17 +164,17 @@
   {
    "source": "cr_us_baa",
    "ok": true,
-   "msg": "FRED BAA10Y | 1986-01-02~2026-12-24 n=10245"
+   "msg": "FRED BAA10Y | 1986-01-02~2026-12-29 n=10247"
   },
   {
    "source": "infl_bei10",
    "ok": true,
-   "msg": "FRED T10YIE | 2003-01-02~2026-12-29 n=6001"
+   "msg": "FRED T10YIE | 2003-01-02~2026-12-30 n=6002"
   },
   {
    "source": "infl_real10",
    "ok": true,
-   "msg": "FRED DFII10 | 2003-01-02~2026-12-28 n=6000"
+   "msg": "FRED DFII10 | 2003-01-02~2026-12-29 n=6001"
   },
   {
    "source": "vol_vix",
@@ -234,7 +234,7 @@
   {
    "source": "eq_sx5e",
    "ok": true,
-   "msg": "Yahoo ^STOXX50E | 2007-03-30~2026-12-30 n=4952"
+   "msg": "Yahoo ^STOXX50E | 2007-03-30~2026-12-29 n=4951"
   },
   {
    "source": "vol_fg",
@@ -309,7 +309,7 @@
   {
    "source": "btc",
    "ok": true,
-   "msg": "Yahoo BTC-USD | 2014-09-17~2026-12-30 n=4488"
+   "msg": "Yahoo BTC-USD | 2014-09-17~2026-12-31 n=4488"
   }
  ]
 }
