@@ -1,10 +1,10 @@
 {
- "updated": "2027-01-01T11:33:33.291756+09:00",
+ "updated": "2027-01-02T02:39:43.465009+09:00",
  "log": [
   {
    "source": "us_policy",
    "ok": true,
-   "msg": "FRED DFEDTAR+DFEDTARU | 1982-09-27~2026-12-31 n=16167"
+   "msg": "FRED DFEDTAR+DFEDTARU | 1982-09-27~2027-01-01 n=16168"
   },
   {
    "source": "us_eff",
@@ -34,7 +34,7 @@
   {
    "source": "kr_policy",
    "ok": true,
-   "msg": "ECOS 722Y001 0101000 (D) | 1999-05-06~2026-12-29 n=10099"
+   "msg": "ECOS 722Y001 0101000 (D) | 1999-05-06~2026-12-30 n=10100"
   },
   {
    "source": "kr_2y",
@@ -239,7 +239,7 @@
   {
    "source": "vol_fg",
    "ok": true,
-   "msg": "CNN Fear & Greed | 2020-07-15~2026-12-31 n=1625"
+   "msg": "CNN Fear & Greed | 2020-07-15~2027-01-01 n=1626"
   },
   {
    "source": "m_us_cpi",
@@ -309,7 +309,7 @@
   {
    "source": "btc",
    "ok": true,
-   "msg": "Yahoo BTC-USD | 2014-09-17~2027-01-01 n=4489"
+   "msg": "Yahoo BTC-USD | 2014-09-17~2027-01-01 n=4490"
   }
  ]
 }
